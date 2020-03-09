@@ -16,3 +16,12 @@ Here we will collect all our small tips and tricks which isn't documentad and yo
 5. Start __analyzer.py__ by hand in cmd.exe with admin privilages:
     * Ex: c:\\windows\py.exe c:\\tmp<path>\analyzer.py
 6. You will see what fails, and if you don't, add more debugging lines or attach `pdb` or any other tool that you like
+
+### How to `git pull` with private changes, without leaking them?
+```
+git add --all
+git commit -m '[STASH]'
+git pull --rebase origin master
+# fix conflict (rebase) if needed
+git reset HEAD~1
+```
