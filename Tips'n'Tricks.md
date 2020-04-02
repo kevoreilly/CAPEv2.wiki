@@ -6,7 +6,7 @@ Here we will collect all our small tips and tricks which isn't documentad and yo
 ### Stop CAPE for maintenance
 * Details can be found in this [commit](https://github.com/kevoreilly/CAPEv2/commit/0b1e56782cd3e05cf8ac203588547e107f306952)
 * To stop it just execute
-    * `ps aux|grep "python3 cuckoo.py"|cut -d" " -f 5| xargs kill -1`
+    * `ps aux|grep "python3 cuckoo.py"|awk '{ print $2 }'| xargs kill -1`
 
 ### How to debug analyzer and any script that executes inside of the virtual machine
 1. Start cape as `CAPE_DBG=1 python3 cuckoo.py -d`
