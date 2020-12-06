@@ -9,6 +9,7 @@ Here we will collect all our small tips and tricks which isn't documentad and yo
     * `ps aux|grep "python3 cuckoo.py"|awk '{ print $2 }'| xargs kill -1`
 
 ### How to debug analyzer and any script that executes inside of the virtual machine
+0. Ensure that you stopped all required services as `systemctl stop cape.service`
 1. Start cape as `CAPE_DBG=1 python3 cuckoo.py -d`
 2. Add a new task, DISABLE __human interaction emulation__ checkbox, set very high __timeout__ like 1000
 3. Once task start, core will upload analyzer folder to virtual machine
